@@ -1,0 +1,29 @@
+/* Ensure the body takes up the full height of the screen */
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  min-height: 100vh;       
+  background-color: #242424; 
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* Container for your content */
+#root {
+  text-align: center;
+}
+
+/* Styling the title specifically */
+h1 {
+  font-size: 3.2em;
+  margin: 0;
+  line-height: 1.1;
+}
+
+/* Optional styling for the paragraph below the title */
+p {
+  color: #888;
+  margin-top: 1rem;
+}
